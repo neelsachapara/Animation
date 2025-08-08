@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  background: #000;
+  height: 100vh;
+  width: 100vw;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+#galaxy {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.star {
+  position: absolute;
+  background: white;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.constellation {
+  position: absolute;
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 1px;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.shooting-star {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 0 10px 2px #fff, 0 0 20px 4px #0ff;
+  pointer-events: none;
+}
+
+.info {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  font-size: 16px;
+  color: #aaa;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border-radius: 8px;
+}
